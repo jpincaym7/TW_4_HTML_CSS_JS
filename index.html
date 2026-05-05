@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page Modular</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#" class="logo">BrandName</a>
+                <ul class="nav-list">
+                    <li><a href="#hero">Inicio</a></li>
+                    <li><a href="#form-section">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Transforma tu visión en realidad digital</h1>
+                    <p>Soluciones innovadoras para empresas que buscan destacar en el mercado moderno.</p>
+                    <a href="#form-section" class="btn btn-primary">Empieza ahora</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="form-section" class="form-section">
+            <div class="container">
+                <div class="grid">
+                    <div class="form-info">
+                        <h2>Contáctanos</h2>
+                        <p>Completa el formulario y nuestro equipo se pondrá en contacto contigo en menos de 24 horas.</p>
+                    </div>
+                    <div class="form-card">
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="fullname">Nombre completo</label>
+                                <input type="text" id="fullname" name="fullname" autocomplete="name">
+                                <span id="fullname-error" class="error-message" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Correo electrónico</label>
+                                <input type="email" id="email" name="email" autocomplete="email">
+                                <span id="email-error" class="error-message" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Teléfono</label>
+                                <input type="tel" id="phone" name="phone" autocomplete="tel">
+                                <span id="phone-error" class="error-message" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Mensaje</label>
+                                <textarea id="message" name="message" autocomplete="off"></textarea>
+                                <div class="char-counter">
+                                    <span id="char-count">0</span>/500
+                                </div>
+                                <span id="message-error" class="error-message" aria-live="polite"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-submit">Enviar mensaje</button>
+                            <div id="form-feedback" class="form-feedback" aria-live="polite"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 BrandName. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
